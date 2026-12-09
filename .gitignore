@@ -1,0 +1,8 @@
+# mzx8-990ad0
+tmp/
+target/
+Thumbs.db
+*.class
+.DS_Store
+bin/
+# sdp6-3040
